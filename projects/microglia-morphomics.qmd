@@ -1,0 +1,26 @@
+---
+title: "Microglia morphological spectrum with MorphOMICs"
+description: "Topological data analysis to infer the phenotypic spectrum of microglia from their morphology in the brain and the retina."
+categories: [Past, immunofluorescence microscopy, morphological reconstructions]
+---
+
+During my postdoctoral fellowship, I studied microglia.
+These highly dynamic non-neuronal cells colonize the central nervous system (CNS) during embryonic development.
+Throughout the organism's lifetime they refine synapses, clear debris and respond to injury.
+
+Microglia change shape to squeeze through crevices formed by neuronal connections, extracellular matrix and other cell bodies.
+We hypothesized that their morphologies carry information about the state of their immediate environment.
+
+I developed MorphOMICs, which combines topology, manifold learning and statistics to analyze 3D microglia reconstructions from fluorescence microscopy images.
+With it, I found region- and sex-specific morphological signatures (Colombo and Cubero et al., 2022).
+I arranged the morphological adaptations as an atlas that recaps developmental and degeneration timelines.
+
+The approach captures subtle morphological differences.
+It identified layer-specific responses to exposure to, and recovery from, anesthetic doses of ketamine.
+We combined it with single-nucleus transcriptomes, open chromatin accessibility in the visual cortex, and in vivo recordings of surrounding neurons.
+Together these showed layer-specific differences in microglial gene expression and confirmed cell-cell interactions between microglia and neuronal populations (Venturino et al., in preparation).
+
+## Code
+
+- [siegert-lab/morphOMICs](https://github.com/siegert-lab/morphOMICs)
+- [rcubero/morphomics_dev](https://github.com/rcubero/morphomics_dev)

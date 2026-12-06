@@ -1,0 +1,29 @@
+---
+title: "microRNA-mediated cardiomyocyte proliferation"
+description: "Bioinformatic approaches to uncover the molecular pathways in microRNA-regulated cardiac regeneration."
+image: images/microrna-network.png
+categories: [Past, bulk RNA-seq, ChIP-seq, protein-protein interaction network, microRNA target prediction]
+---
+
+![microRNA-regulated interactions in cardiomyocyte proliferation.](images/microrna-network.png){width=70%}
+
+Mammalian hearts lose their ability to proliferate shortly after birth.
+When the heart is damaged, cardiomyocytes attempt to proliferate, but their capacity to replace injured tissue is limited.
+Connective tissue fills the large gaps instead.
+The result is a weakened heart that remains exposed to the next cardiomyopathic injury.
+Understanding the mechanisms that reactivate cardiomyocyte proliferation is key to treating cardiovascular disease.
+
+In 2012, Dr. Ana Eulalio's group in Dr. Mauro Giacca's laboratory at the International Centre for Genetic Engineering and Biotechnology made a discovery.
+Certain microRNAs injected into injured rat hearts promoted cardiomyocyte proliferation and closed the injury.
+Two highly pro-proliferative microRNAs were hsa-miR-590-3p and hsa-miR-199a-3p.
+
+MicroRNAs are short RNA sequences that inhibit the translation of the mRNAs they bind.
+Transfecting cardiomyocytes with these microRNAs therefore lowers the protein expression of their targets.
+The effect cascades through the interaction network and eventually activates transcription factors that complete the cell cycle.
+Bulk RNA sequencing of cardiomyocytes transfected with either microRNA showed upregulation of cell-cycle mRNAs and downregulation of connective tissue signaling.
+
+The [network inference](network-inference.qmd) project describes how I modeled the molecular mechanisms behind this effect.
+
+## Code
+
+- [rcubero/microRNA_network](https://github.com/rcubero/microRNA_network)

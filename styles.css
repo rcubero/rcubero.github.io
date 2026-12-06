@@ -1,0 +1,4 @@
+/* Small adjustments on top of the cosmo/darkly themes. */
+.quarto-grid-item .listing-description {
+  font-size: 0.9rem;
+}

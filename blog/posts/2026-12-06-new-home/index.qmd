@@ -1,0 +1,12 @@
+---
+title: "A new home for this blog"
+description: "The site moved from Notion to GitHub Pages and now has an RSS feed."
+date: 2026-12-06
+categories: [meta]
+---
+
+This blog and my project pages now live at <https://rcubero.github.io>.
+They replace the Notion page I kept until 2023.
+
+Every page is a plain text file in a public GitHub repository.
+New posts appear in the [RSS feed](../../index.xml), which any feed reader can follow.

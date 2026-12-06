@@ -1,0 +1,34 @@
+---
+title: "Network inference"
+description: "Statistical inference and linear optimization to infer an interaction network."
+categories: [Past, bulk RNA-seq, in vivo electrophysiology, protein-protein interaction network, microRNA target prediction, ChIP-seq]
+---
+
+During my PhD, I joined a Marie Curie Initial Training Network that applied statistical physics to networks across disciplines (NETADIS).
+There I worked on algorithms that infer interaction networks from large-scale datasets.
+
+High-throughput techniques let researchers measure the state of many cellular components at once.
+Together with complete genome sequencing, they made it possible to reconstruct cellular pathways.
+Researchers then studied the structure of metabolic, gene regulatory, signaling and protein-protein interaction networks.
+These networks share features with social and technological networks, and those features can be read in terms of biological function.
+
+Structure alone is not enough to explain a phenotype.
+Networks with similar topologies do not necessarily behave alike dynamically.
+A system-level understanding also needs the dynamics of the network.
+The choice of dynamical model depends on the question and on the data available for the system.
+
+This study aimed to understand cardiomyocyte proliferation, with cardiovascular disease in mind.
+Cardiac cells lose the ability to proliferate shortly after birth, so an adult heart cannot repair itself.
+Earlier studies found microRNAs that regulate the exit of adult cardiomyocytes from the cell cycle, but none that promote re-entry.
+A high-throughput screen then identified microRNAs that stimulate cardiomyocyte proliferation in rats and mice and promote cardiac repair (see [microRNA-mediated cardiomyocyte proliferation](microrna-cardiomyocyte-proliferation.qmd)).
+How these microRNAs act was still poorly understood.
+
+MicroRNAs regulate the production of proteins with a broad range of functions.
+The thesis therefore studied a microRNA-regulated protein-protein interaction network, its structure and its biological meaning.
+The screening data were sparse and noisy, which ruled out inferring the network's dynamics from them alone.
+I therefore integrated the experimental data with bioinformatic datasets on biomolecular networks.
+The resulting interaction network highlights the Wnt and Hippo signaling pathways in microRNA-mediated cardiomyocyte proliferation.
+
+## Code
+
+- [rcubero/microRNA_network](https://github.com/rcubero/microRNA_network)

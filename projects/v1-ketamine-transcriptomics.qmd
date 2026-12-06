@@ -1,0 +1,10 @@
+---
+title: "Transcriptomic profiling of V1 cell populations after anesthetic ketamine exposure"
+description: "Single-nucleus RNA and open chromatin sequencing of the primary visual cortex in control mice and mice exposed to an anesthetic ketamine dose."
+categories: [Past, single-nucleus RNA-seq, single-nucleus ATAC-seq]
+---
+
+Next-generation sequencing of RNA and open chromatin regions in single nuclei from the primary visual cortex (V1).
+The comparison is between control female mice and female mice exposed to an anesthetic ketamine cocktail.
+
+This work complements the microglia morphology analysis in [MorphOMICs](microglia-morphomics.qmd).

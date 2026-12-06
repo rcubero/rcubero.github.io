@@ -1,0 +1,11 @@
+---
+title: "Action representation in the posterior parietal cortex"
+description: "Statistical inference and manifold learning on neural responses to performed and observed behaviors."
+categories: [Past, calcium imaging, behavioral videos]
+---
+
+Statistical inference and manifold learning on calcium imaging responses to performed and observed behaviors, recorded in the posterior parietal cortex (PPC) and M2.
+
+## Code
+
+- [rcubero/PPC_Analysis](https://github.com/rcubero/PPC_Analysis)

@@ -1,0 +1,9 @@
+---
+title: "Brain oscillations after ketamine exposure"
+description: "Tracking neuronal network dynamics during exposure to anesthetic ketamine and the recovery that follows."
+categories: [Past, in vivo electrophysiology, local field potentials]
+---
+
+Tracking neuronal network dynamics in response to anesthetic ketamine and the subsequent recovery, from in vivo recordings and local field potentials.
+
+This work complements the microglia morphology analysis in [MorphOMICs](microglia-morphomics.qmd).

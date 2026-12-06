@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Ryan Cubero"
+  description: "Blog and projects of Ryan Cubero: statistical physics, information theory and computational biology."
+  # site-url is required for the RSS feed. Quarto writes absolute links from it.
+  site-url: https://rcubero.github.io
+  favicon: images/portrait.png
+  open-graph: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: blog/index.qmd
+        text: Blog
+      - href: projects/index.qmd
+        text: Projects
+    right:
+      - icon: github
+        href: https://github.com/rcubero
+        aria-label: GitHub
+      - icon: rss
+        href: blog/index.xml
+        aria-label: RSS feed
+  page-footer:
+    center: "Ryan Cubero · [RSS feed](/blog/index.xml)"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    html-math-method: katex
+
+execute:
+  # Pages with code run on your Mac; the GitHub build reuses the stored results in _freeze/.
+  freeze: auto
