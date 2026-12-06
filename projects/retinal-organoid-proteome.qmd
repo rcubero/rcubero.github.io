@@ -1,6 +1,7 @@
 ---
 title: "Tissue enrichment analysis of 3D retinal organoids"
 description: "Tissue enrichment analysis of mass spectrometry proteomes from 3D retinal organoids."
+image: images/TissueEnrichment.png
 categories: [Past, mass spectrometry proteome]
 ---
 

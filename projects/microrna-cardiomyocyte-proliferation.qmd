@@ -1,7 +1,7 @@
 ---
 title: "microRNA-mediated cardiomyocyte proliferation"
 description: "Bioinformatic approaches to uncover the molecular pathways in microRNA-regulated cardiac regeneration."
-image: images/microrna-network.png
+image: images/microRNA_cardiomyocyte.png
 categories: [Past, bulk RNA-seq, ChIP-seq, protein-protein interaction network, microRNA target prediction]
 ---
 

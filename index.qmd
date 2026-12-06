@@ -19,25 +19,29 @@ about:
     - icon: person-badge
       text: ORCID
       href: https://orcid.org/0000-0003-0002-1867
-    - icon: bluesky
-      text: Bluesky
-      href: https://bsky.app/profile/TODO-bluesky-handle
     - icon: instagram
       text: Instagram
-      href: https://www.instagram.com/TODO-instagram-handle
+      href: https://www.instagram.com/ryanthetickler
     - icon: envelope
       text: Email
-      href: mailto:TODO-email-address
+      href: mailto:cubero.ryan@gmail.com
 ---
 
-I am a research scientist and strategist in pharma, based in Vienna.
-I build and maintain transcriptomic profiling infrastructure for small-molecule drug discovery.
 
+I'm a data scientist and bioinformatician at QUANTRO Therapeutics, a start-up biotech pharma company in Vienna, Austria. I build and maintain transcriptomic profiling infrastructure for small-molecule drug discovery.
+
+## Research Interest
+I am interested in developing multi-faceted algorithms to gain non-trivial and insightful patterns in large-scale biological data.
+
+## Background
 I hold a PhD in statistical physics.
-My research sits between physics, applied mathematics, molecular biology and neuroscience.
-It covers the information theory of data representations, neural coding, network inference, and the topology of microglia shapes.
+My research work sits between physics, applied mathematics, molecular biology and neuroscience. It covers the information theory of data representations, neural coding, network inference, statistical modeling and the topology of microglia morphology.
+
+## Outside interest
+trail running, cross-stitch, origami, crochet, amateur microscopy and paleontology, retro gaming, and classical music.
+
 
 This site holds my [blog](blog/index.qmd) and a record of my [projects](projects/index.qmd).
 You can follow new posts through the [RSS feed](blog/index.xml).
 
-Outside work: trail running, cross-stitch, origami, crochet, amateur microscopy and paleontology, retro gaming, and classical music.
+

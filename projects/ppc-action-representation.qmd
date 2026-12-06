@@ -1,6 +1,7 @@
 ---
 title: "Action representation in the posterior parietal cortex"
 description: "Statistical inference and manifold learning on neural responses to performed and observed behaviors."
+image: images/PPC.png
 categories: [Past, calcium imaging, behavioral videos]
 ---
 

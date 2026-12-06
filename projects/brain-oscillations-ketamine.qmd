@@ -1,6 +1,7 @@
 ---
 title: "Brain oscillations after ketamine exposure"
 description: "Tracking neuronal network dynamics during exposure to anesthetic ketamine and the recovery that follows."
+image: images/LFP.png
 categories: [Past, in vivo electrophysiology, local field potentials]
 ---
 

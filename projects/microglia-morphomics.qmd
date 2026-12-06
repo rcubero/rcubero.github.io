@@ -1,6 +1,7 @@
 ---
 title: "Microglia morphological spectrum with MorphOMICs"
 description: "Topological data analysis to infer the phenotypic spectrum of microglia from their morphology in the brain and the retina."
+image: images/morphOMICs.png
 categories: [Past, immunofluorescence microscopy, morphological reconstructions]
 ---
 

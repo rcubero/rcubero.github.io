@@ -1,7 +1,7 @@
 ---
 title: "Multiscale relevance"
 description: "A featureless, model-free method to identify informative neurons from their spiking across a broad range of timescales."
-image: images/rank-frequency.png
+image: images/MSR.png
 categories: [Past, in vivo electrophysiology, calcium imaging]
 ---
 
