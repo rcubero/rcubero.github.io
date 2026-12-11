@@ -28,18 +28,19 @@ about:
 ---
 
 
-I'm a data scientist and bioinformatician at QUANTRO Therapeutics, a start-up biotech pharma company in Vienna, Austria. I build and maintain transcriptomic profiling infrastructure for small-molecule drug discovery.
+I'm a data scientist and bioinformatician at QUANTRO Therapeutics, a start-up biotech pharma company in Vienna, Austria. 
+I build and maintain transcriptomic profiling infrastructure for small-molecule drug discovery.
 
 ## Research Interest
 I am interested in developing multi-faceted algorithms to gain non-trivial and insightful patterns in large-scale biological data.
 
 ## Background
-I hold a PhD in statistical physics.
-My research work sits between physics, applied mathematics, molecular biology and neuroscience. It covers the information theory of data representations, neural coding, network inference, statistical modeling and the topology of microglia morphology.
+I hold a PhD in statistical physics, carried out my work in Trieste (IT), Trondheim (NO) and Klosterneuburg (AT).
+My research work sits in the interfaces of physics, applied mathematics, molecular biology and neuroscience. 
+It covers the information theory of data representations, neural coding and decoding, network inference, statistical modeling and the topology of complex tree morphologies.
 
 ## Outside interest
-trail running, cross-stitch, origami, crochet, amateur microscopy and paleontology, retro gaming, and classical music.
-
+Trail running and hiking • Cross-stitch • Origami • Crochet and amigurumi • Fiction and non-fiction books • Open science advocacy • Amateur microscopy • Amateur paleontology • Console and retro gaming • Opera and classical concerts
 
 This site holds my [blog](blog/index.qmd) and a record of my [projects](projects/index.qmd).
 You can follow new posts through the [RSS feed](blog/index.xml).
