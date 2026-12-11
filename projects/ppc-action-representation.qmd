@@ -5,7 +5,7 @@ image: images/PPC.png
 categories: [Past, calcium imaging, behavioral videos]
 ---
 
-Statistical inference and manifold learning on calcium imaging responses to performed and observed behaviors, recorded in the posterior parietal cortex (PPC) and M2.
+Statistical inference and manifold learning on calcium imaging responses to performed and observed behaviors, recorded in the posterior parietal cortex (PPC) and M2. We claim that the mouse PPC is not the brain region to look for encoding of observed behaviors, where mirror cells in its primate analog were discovered and extensively studied (Di Pellegrino et al., 1992; Gallese et al., 1996; Rizzolatti et al., 1996)
 
 ## Code
 

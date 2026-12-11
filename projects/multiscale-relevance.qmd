@@ -15,16 +15,13 @@ The average cost of encoding the data is the Shannon entropy,
 
 $$H[s] = - \sum_{s} p(s) \log p(s) = -\sum_s \frac{k_s}{M} \log \frac{k_s}{M} = -\sum_k \frac{k m_k}{M} \log \frac{k}{M},$$
 
-where $k_s$ is the number of times state $s$ is observed, $m_k$ is the number of states observed exactly $k$ times, and $M$ is the size of the data.
-This cost pays for both information about the data-generating distribution and noise.
-$H[s]$ therefore measures the resolution of the data, not its information content.
-The information content is measured by the relevance,
+where $k_s$ is the number of times state $s$ is observed, $m_k$ is the number of states observed exactly $k$ times, and $M$ is the size of the data. This cost pays for both information about the data-generating distribution and noise. $H[s]$ therefore measures the resolution of the data, not its information content. We argue that the information content is measured by the relevance,
 
-$$H[k] = -\sum_k \frac{k m_k}{M} \log \frac{k m_k}{M}.$$
+$$H[k] = -\sum_k \frac{k m_k}{M} \log \frac{k m_k}{M},$$
 
-Datasets that maximize relevance have broad distributions (Cubero et al., 2019).
-I compressed data from spin models and restricted Boltzmann machines optimally, in the sense of minimum description length (Grünwald, 2007).
-Typical samples, drawn by MCMC sampling of the dataset space, maximize relevance and show broad distributions (Cubero et al., 2018).
+and datasets that maximize relevance exhibit broad distributions (Cubero et al., 2019).
+
+I sampled the space of all possible compressed data from spin models and restricted Boltzmann machines optimally, in the sense of minimum description length (Grünwald, 2007). Typical samples, drawn by MCMC sampling of the dataset space, maximize relevance and show broad distributions (Cubero et al., 2018).
 
 To connect this with biological systems that must represent a stimulus efficiently, I studied neurons in freely behaving rats.
 Neurons that fire with maximal relevance across multiple timescales are the ones that decode spatial and head-direction information (Cubero et al., 2020).

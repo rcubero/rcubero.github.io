@@ -5,4 +5,4 @@ image: images/TissueEnrichment.png
 categories: [Past, mass spectrometry proteome]
 ---
 
-Tissue enrichment analysis of mass spectrometry proteome data from 3D retinal organoids.
+Tissue enrichment analysis of mass spectrometry proteome data from 3D retinal organoids. Mass spectrometry proteome was done on bubble formations of 3D retinal organoids to establish its potential counterpart in human developing retina. We used gene set enrichment (GSEA)-style analysis to find which among sampled retinal regions the organoids resemble (Bartalska, Hübschmann, Korkut-Demirbaş et. al., 2022).
