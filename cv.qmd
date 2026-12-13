@@ -63,8 +63,8 @@ Thesis: *The white noise path integration of the harmonic oscillator with dampin
 
 ## Software
 
-**[MorphOMICs](https://github.com/rcubero/MorphOMICs)**: topological analysis and mapping of microglia morphology.
-**[MSR](https://github.com/rcubero/MSR)**: resolution-relevance curves applied to neural data
+- **[MorphOMICs](https://github.com/rcubero/MorphOMICs)**: topological analysis and mapping of microglia morphology.
+- **[MSR](https://github.com/rcubero/MSR)**: resolution-relevance curves applied to neural data
 
 
 ## Fellowships and grants

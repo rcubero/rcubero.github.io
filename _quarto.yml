@@ -13,12 +13,12 @@ website:
     left:
       - href: index.qmd
         text: About
+      - href: cv.qmd
+        text: CV
       - href: blog/index.qmd
         text: Blog
       - href: projects/index.qmd
         text: Projects
-      - href: cv.qmd
-        text: CV
     right:
       - icon: github
         href: https://github.com/rcubero
