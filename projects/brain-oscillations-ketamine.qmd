@@ -5,6 +5,8 @@ image: images/LFP.png
 categories: [Past, in vivo electrophysiology, local field potentials]
 ---
 
+![Figure 1.](images/LFP.png){width=70%}
+
 In this project, we recorded local field potentials from mouse primary visual cortex (V1) with chronically implanted tetrodes, starting in the awake state and continuing through ketamine–xylazine anesthesia and recovery (continuously for up to 6 hours). We observe a rise in gamma band activity immediately after injection. Slow-wave activity (0–5 Hz) dominates afterwards, a pattern known from deep anesthesia and sleep (Steriade et al., 1993; Sanchez-Vives et al., 2017). After about an hour, slow waves become intermittent and beta activity increases, which suggests a move toward a more activated state. Tort-Colet et al. (2021) saw alternation between slow-wave and activated states in rat V1 during recovery from ketamine–medetomidine anesthesia. We were testing wether mouse recovery follows the same pattern between males and females, and whether microglia-depleted brains behave the same.
 
 This work complements the microglia morphology analysis in [MorphOMICs](microglia-morphomics.qmd).

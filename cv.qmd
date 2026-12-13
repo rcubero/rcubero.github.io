@@ -1,0 +1,115 @@
+---
+title: "Curriculum Vitae"
+---
+
+**Ryan John Cubero**
+
+*Last updated: December 2026*
+
+## Research profile
+
+Statistical physicist working on how to find structure in large, undersampled biological data. I develop model-free methods based on relevance, minimum description length and topological data analysis. I have applied them to neural coding and decoding, tree-like cell morphologies and single-cell transcriptomes, and since 2023 to perturbation transcriptomics in small-molecule drug discovery.
+
+## Positions
+
+**Bioinformatician and Data Scientist**, QUANTRO Therapeutics GmbH, Vienna, Austria. Oct 2023 – present
+
+- Build and maintain transcriptomic profiling infrastructure for small-molecule drug discovery, from data architecture to analysis reports for wet-lab teams.
+- Developed statistical quality-control measures for targeted, time-resolved transcriptomic read-outs.
+- Developed clustering methods to infer the mechanism of action of approved drugs from time-resolved transcriptomic profiles.
+- Trained ML models and fine-tuned large language models to pre-screen small-molecule libraries against a target of interest.
+
+**Postdoctoral Fellow** (ISTplus, Marie Skłodowska-Curie COFUND), Institute of Science and Technology Austria (ISTA), Klosterneuburg, in the group of Sandra Siegert. Oct 2019 – Jul 2023
+
+- Co-developed MorphOMICs, a topological data analysis pipeline that maps 3D microglia morphology across brain regions, sex, development and disease. Led the computational and statistical work with algebraic topologists at EPFL and KTH.
+- Analysed morphological, transcriptomic and electrophysiological responses of mouse primary visual cortex to repeated ketamine exposure.
+- Built a single-cell RNA-seq alignment and analysis pipeline, with probabilistic methods for cell-type classification and ligand–receptor communication.
+
+**Doctoral then Postdoctoral Researcher**, Kavli Institute for Systems Neuroscience, NTNU, Trondheim, Norway, with Yasser Roudi. Feb 2016 – Sep 2019
+
+- Showed that power-law frequency distributions, widespread across complex systems, arise in maximally informative representations and minimum description length codes.
+- Developed Multiscale Relevance, a non-parametric method that finds neurons encoding spatial navigation without assuming a tuning model.
+- Used dimensionality reduction and generalized linear models to show stable representations of posture and movement in parietal and motor cortex.
+
+## Education
+
+**PhD in Statistical Physics**, Scuola Internazionale Superiore di Studi Avanzati (SISSA), Trieste, Italy. Sep 2014 – Oct 2018
+Thesis: *Statistical mechanics of samples, efficient representations and criticality*. Supervisors: Matteo Marsili (ICTP) and Yasser Roudi (KISN). Research stay at KISN, Trondheim, 2016–2018.
+
+**Postgraduate Diploma in Condensed Matter Physics, with distinction**, Abdus Salam International Centre for Theoretical Physics (ICTP), Trieste, Italy. Sep 2013 – Aug 2014
+Thesis: *Network approaches towards understanding microRNA regulation of cardiomyocyte proliferation*.
+
+**Master of Science in Physics (all but dissertation)**, De La Salle University – Manila, Philippines. Sep 2011 – Aug 2013
+Coursework and qualifying exams completed with high marks (classical mechanics, electrodynamics, quantum mechanics, statistical mechanics).
+
+**Bachelor of Science in Physics, summa cum laude**, Mindanao State University – Iligan Institute of Technology, Philippines. Jun 2006 – Mar 2010
+Thesis: *The white noise path integration of the harmonic oscillator with damping*.
+
+## Publications
+
+\* and \*\* mark equal contributions.
+
+1. A Venturino, , **RJ Cubero**, S Siegert. Corticosterone-linked microglial activity underpins sexually dimorphic neuroplasticity after ketamine anesthesia. *Science Advances* 12(31), eadz6517 (2026). [doi:10.1038/10.1126/sciadv.adz6517](https://doi.org/10.1126/sciadv.adz6517)
+2. G Colombo\*, **RJ Cubero**\*, L Kanari, A Venturino, R Schulz, M Scolamiero, J Agerberg, H Mathys, LH Tsai, W Chachólski, K Hess, S Siegert. A tool for mapping microglial morphology, MorphOMICs, reveals brain-region and sex-dependent phenotypes. *Nature Neuroscience* 25, 1379–1393 (2022). [doi:10.1038/s41593-022-01167-6](https://doi.org/10.1038/s41593-022-01167-6)
+3. EG Simmonds, …, **RJ Cubero**, …. Insights into the quantification and reporting of model-related uncertainty across different disciplines. *iScience* (2022). [doi:10.1016/j.isci.2022.105512](https://doi.org/10.1016/j.isci.2022.105512)
+4. K Bartalska\*, V Hübschmann\*, M Korkut-Demirbaş\*, **RJ Cubero**, A Venturino, K Rössler, T Czech, S Siegert. A systematic characterization of microglia-like cell occurrence during retinal organoid differentiation. *iScience* 25(7), 104580 (2022). [doi:10.1016/j.isci.2022.104580](https://doi.org/10.1016/j.isci.2022.104580)
+5. A Venturino, R Schulz, H De Jesús-Cortés, ME Maes, B Nagy, F Reilly-Andújar, G Colombo, **RJ Cubero**, FES Uiterkamp, MF Bear, S Siegert. Microglia enable mature perineuronal nets disassembly upon anesthetic ketamine exposure or 60-Hz light entrainment in the healthy brain. *Cell Reports* 36(1), 109313 (2021). [doi:10.1016/j.celrep.2021.109313](https://doi.org/10.1016/j.celrep.2021.109313)
+6. A Raso, E Dirkx, V Sampaio-Pinto, H el Azzouzi, **RJ Cubero**, D Sorensen, L Ottaviani, S Olieslagers, M Huibers, R de Weger, S Siddiqi, …, LJ De Windt. A microRNA program regulates the balance between cardiomyocyte hyperplasia and hypertrophy and stimulates cardiac regeneration. *Nature Communications* 12(1) (2021). [doi:10.1038/s41467-022-32785-0](https://doi.org/10.1038/s41467-022-32785-0)
+7. **RJ Cubero**, M Marsili, Y Roudi. Multiscale relevance and informative encoding in populations of neurons. *Journal of Computational Neuroscience* (2020). [doi:10.1007/s10827-020-00740-x](https://doi.org/10.1007/s10827-020-00740-x)
+8. T Tombaz\*, BA Dunn\*, K Hovde\*\*, **RJ Cubero**\*\*, B Mimica, P Mamidanna, Y Roudi, JR Whitlock. Action representation in the mouse parieto-frontal network. *Scientific Reports* 10(1) (2020). [doi:10.1038/s41598-020-62089-6](https://doi.org/10.1038/s41598-020-62089-6)
+9. **RJ Cubero**, J Jo, M Marsili, Y Roudi, J Song. Statistical criticality arises in most informative representations. *Journal of Statistical Mechanics: Theory and Experiment* 2019(6), 063402 (2019). [doi:10.1088/1742-5468/ab16c8](https://doi.org/10.1088/1742-5468/ab16c8)
+10. C Torrini, **RJ Cubero**, E Dirkx, L Braga, H Ali, G Prosdocimo, MI Gutierrez, C Collesi, D Licastro, L Zentilin, M Mano, M Vendruscolo, M Marsili, A Samal, M Giacca. Common regulatory pathways mediate activity of microRNAs inducing cardiomyocyte proliferation. *Cell Reports* 27(9) (2019). [doi:10.1016/j.celrep.2019.05.005](https://doi.org/10.1016/j.celrep.2019.05.005)
+11. **RJ Cubero**, M Marsili, Y Roudi. Minimum description length codes are critical. *Entropy* 20(10), 755 (2018). [doi:10.3390/e20100755](https://doi.org/10.3390/e20100755)
+
+## Software
+
+**[MorphOMICs](https://github.com/rcubero/MorphOMICs)**: topological analysis and mapping of microglia morphology.
+**[MSR](https://github.com/rcubero/MSR)**: resolution-relevance curves applied to neural data
+
+
+## Fellowships and grants
+
+- 2023: ASAPBio Fellowship (Accelerating Science and Publication in Biology), Mar–Dec 2023
+- 2019–21: ISTplus Postdoctoral Fellowship (H2020 Marie Skłodowska-Curie COFUND), ISTA
+- 2014–16: Marie Curie PhD Fellowship, ITN Statistical Physics Approaches to Networks Across Disciplines (NETADIS)
+- 2013–14: Postgraduate Diploma Scholarship, ICTP
+
+## Selected awards
+
+- 2014: Best Student Award, Postgraduate Diploma in Condensed Matter Physics, ICTP
+- 2010: Summa cum laude and Institute Valedictorian (top of about 1,000 graduates), MSU-IIT
+- 2010: Outstanding Undergraduate Thesis in Physics, MSU-IIT
+
+## Selected talks
+
+- 2022: Typical properties of maximally informative datasets. Computational Biology Meeting, ISTA, Austria
+- 2022: Unraveling the spectrum of microglia morphologies using MorphOMICs. ISTA Life Science Retreat, Retz, Austria
+- 2021: Dissecting microglia morphological heterogeneity using MorphOMICs. Life Science Seminar, ISTA, Austria
+- 2020: Tracing a development and degeneration trajectory of microglia in the retina using only its morphology. NTNU, Trondheim, Norway
+- 2019: Featureless selection of informative neurons in the brain using Multiscale Relevance. From Molecular Basis to Predictability and Control of Evolution, NORDITA, Stockholm, Sweden
+- 2019: Towards an unsupervised search for relevant neurons in the brain using Multiscale Relevance. ISTA, Austria
+- 2015: Network approaches towards understanding miRNA-mediated cardiomyocyte proliferation. NETADIS 2015, London, UK
+
+Selected posters: European Meeting on Glial Cells in Health and Disease, Berlin (2023); FASEB Retinal Neurobiology and Visual Processing, USA (2022); EMBO Workshop Microglia (2021); Austrian Neuroscience Association Meeting, Salzburg (2021); Nordic Probabilistic AI School, Trondheim (2019).
+
+## Teaching
+
+- 2019: Lecturer and course co-organizer, *Concepts in Data Analysis* (PhD level), NTNU
+- 2018–19: Guest lecturer, Neural decoding, NEVR3004 *Neural Networks* (MSc level), NTNU
+- 2010–13: Physics and mathematics instructor at MSU-IIT; De La Salle University – Manila; Far Eastern University – East Asia College; Maritime Academy of Asia and the Pacific
+
+## Supervision
+
+- 2022: MohammadAmin Alamalhoda, ISTern summer intern, ISTA. Beta–gamma oscillatory interactions in V1 after ketamine anaesthesia
+- 2022: R Bagwe, MSc thesis (co-supervisor), TU Chemnitz. Activity of putative excitatory and inhibitory V1 neurons under anaesthesia using machine learning
+- 2021: Ionelia Buzatu, ISTern summer intern, ISTA. Transcriptomic optimal control
+- 2020: F Silva, MSc thesis (co-supervisor), ICTP. Clustering strategy for selection of relevant genes in single-cell transcriptomics
+- 2016: M Khodadadi, Diploma thesis (co-supervisor), ICTP. Critical variable selection for keyword extraction
+- 2011: Three BSc theses (co-supervisor), MSU-IIT: white noise path integrals for quantum and polymer systems
+
+## Service
+
+- **Referee:** Physical Review E; Entropy; Symmetry; Theory in Biosciences; Frontiers in Neuroscience.
+- **Open science:** led a PREreview crowd-review community of early-career neuroscientists reviewing recent preprints, 2022-2025.
+- **Outreach:** colloquia for Philippine physics students and teachers (LiTalk research colloquium; MSU-IIT Physics Outreach), 2022.
+- **Membership:** Austrian Neuroscience Association, 2021–2023.

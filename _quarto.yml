@@ -17,6 +17,8 @@ website:
         text: Blog
       - href: projects/index.qmd
         text: Projects
+      - href: cv.qmd
+        text: CV
     right:
       - icon: github
         href: https://github.com/rcubero
