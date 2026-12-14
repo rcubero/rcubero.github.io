@@ -14,7 +14,7 @@ Statistical physicist working on how to find structure in large, undersampled bi
 
 **Bioinformatician and Data Scientist**, QUANTRO Therapeutics GmbH, Vienna, Austria. Oct 2023 – present
 
-- Build and maintain transcriptomic profiling infrastructure for small-molecule drug discovery, from data architecture to analysis reports for wet-lab teams.
+- Built and maintained transcriptomic profiling infrastructure for small-molecule drug discovery, from data architecture to analysis reports for wet-lab teams.
 - Developed statistical quality-control measures for targeted, time-resolved transcriptomic read-outs.
 - Developed clustering methods to infer the mechanism of action of approved drugs from time-resolved transcriptomic profiles.
 - Trained ML models and fine-tuned large language models to pre-screen small-molecule libraries against a target of interest.
@@ -34,7 +34,7 @@ Statistical physicist working on how to find structure in large, undersampled bi
 ## Education
 
 **PhD in Statistical Physics**, Scuola Internazionale Superiore di Studi Avanzati (SISSA), Trieste, Italy. Sep 2014 – Oct 2018
-Thesis: *Statistical mechanics of samples, efficient representations and criticality*. Supervisors: Matteo Marsili (ICTP) and Yasser Roudi (KISN). Research stay at KISN, Trondheim, 2016–2018.
+Thesis: *Statistical mechanics of samples, efficient representations and criticality*. Supervisors: Matteo Marsili (ICTP) and Yasser Roudi (KISN). Research stay at KISN, Trondheim and at ICTP, Trieste, 2016–2018.
 
 **Postgraduate Diploma in Condensed Matter Physics, with distinction**, Abdus Salam International Centre for Theoretical Physics (ICTP), Trieste, Italy. Sep 2013 – Aug 2014
 Thesis: *Network approaches towards understanding microRNA regulation of cardiomyocyte proliferation*.
@@ -60,6 +60,10 @@ Thesis: *The white noise path integration of the harmonic oscillator with dampin
 9. **RJ Cubero**, J Jo, M Marsili, Y Roudi, J Song. Statistical criticality arises in most informative representations. *Journal of Statistical Mechanics: Theory and Experiment* 2019(6), 063402 (2019). [doi:10.1088/1742-5468/ab16c8](https://doi.org/10.1088/1742-5468/ab16c8)
 10. C Torrini, **RJ Cubero**, E Dirkx, L Braga, H Ali, G Prosdocimo, MI Gutierrez, C Collesi, D Licastro, L Zentilin, M Mano, M Vendruscolo, M Marsili, A Samal, M Giacca. Common regulatory pathways mediate activity of microRNAs inducing cardiomyocyte proliferation. *Cell Reports* 27(9) (2019). [doi:10.1016/j.celrep.2019.05.005](https://doi.org/10.1016/j.celrep.2019.05.005)
 11. **RJ Cubero**, M Marsili, Y Roudi. Minimum description length codes are critical. *Entropy* 20(10), 755 (2018). [doi:10.3390/e20100755](https://doi.org/10.3390/e20100755)
+
+### In preparation
+
+- **RJ Cubero** The information cost of Gaussianity. _To be posted on arXiv once a full draft exists._
 
 ## Software
 
@@ -94,7 +98,7 @@ Selected posters: European Meeting on Glial Cells in Health and Disease, Berlin 
 
 ## Teaching
 
-- 2019: Lecturer and course co-organizer, *Concepts in Data Analysis* (PhD level), NTNU
+- 2019: Lecturer and course co-organizer, *Concepts in Data Analysis* (MSc and PhD level), NTNU
 - 2018–19: Guest lecturer, Neural decoding, NEVR3004 *Neural Networks* (MSc level), NTNU
 - 2010–13: Physics and mathematics instructor at MSU-IIT; De La Salle University – Manila; Far Eastern University – East Asia College; Maritime Academy of Asia and the Pacific
 
