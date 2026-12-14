@@ -4,14 +4,14 @@ description: "Past and present research projects, with code and data types."
 listing:
   # Listed in this order. Add a current project at the top with categories: [Current, ...].
   contents:
+    - multiscale-relevance.qmd
     - microglia-morphomics.qmd
     - v1-ketamine-transcriptomics.qmd
     - brain-oscillations-ketamine.qmd
-    - retinal-organoid-proteome.qmd
-    - ppc-action-representation.qmd
-    - multiscale-relevance.qmd
-    - microrna-cardiomyocyte-proliferation.qmd
     - network-inference.qmd
+    - microrna-cardiomyocyte-proliferation.qmd
+    - ppc-action-representation.qmd
+    - retinal-organoid-proteome.qmd
   sort: false
   type: grid
   categories: true
